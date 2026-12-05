@@ -1,7 +1,19 @@
 # SwipeDismissTouchListener
+
 Swipe dismiss on any ViewGroup
 
-[![Build Status](https://travis-ci.org/Commit451/SwipeDismissTouchListener.svg?branch=master)](https://travis-ci.org/Commit451/SwipeDismissTouchListener) [![](https://jitpack.io/v/Commit451/SwipeDismissTouchListener.svg)](https://jitpack.io/#Commit451/SwipeDismissTouchListener)
+[![Build](https://github.com/Commit451/SwipeDismissTouchListener/actions/workflows/ci.yml/badge.svg)](https://github.com/Commit451/SwipeDismissTouchListener/actions/workflows/ci.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/com.commit451/swipedismisstouchlistener.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.commit451/swipedismisstouchlistener)
+
+## Dependency
+
+Add `mavenCentral()` to your dependency repositories, then use the latest published version:
+
+```kotlin
+dependencies {
+    implementation("com.commit451:swipedismisstouchlistener:1.0.1")
+}
+```
 
 # Usage
 ```java
