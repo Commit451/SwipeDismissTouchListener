@@ -2,15 +2,25 @@ plugins {
     alias(libs.plugins.android.application)
 }
 
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
 android {
     namespace = "com.commit451.swipedismisstouchlistener.sample"
-    compileSdk = 37
+    compileSdk {
+        version = release(libs.versions.compileSdk.get().toInt()) {
+            minorApiLevel = libs.versions.compileSdkMinor.get().toInt()
+        }
+    }
 
     defaultConfig {
         applicationId = "com.commit451.swipedismisstouchlistener.sample"
         // appcompat 1.8 requires API 23; the library still supports API 15.
-        minSdk = 23
-        targetSdk = 37
+        minSdk = libs.versions.sampleMinSdk.get().toInt()
+        targetSdk = libs.versions.targetSdk.get().toInt()
         versionCode = 1
         versionName = "1.0"
     }
